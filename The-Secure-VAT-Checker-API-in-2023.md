@@ -1,0 +1,5 @@
+Many nations require enterprises that reach a specific revenue threshold or conduct a certain number of transactions to have a [VAT number validation API](https://vatcheck.io/). Businesses who sell products or services to other VAT-registered companies may find a VAT number advantageous as it enables them to recoup the VAT they have already paid on their expenditures.
+
+Although the sales tax, which is comparable to VAT, is not a federal tax in the United States, some states do have it. You can get in touch with the tax authority in the state where the business is based if you need to confirm a company's sales tax registration in the United States.
+Please keep in mind that VAT numbers can vary over time, therefore it's crucial to double-check them before using them. Also, the process for confirming VAT numbers varies by nation, so it's crucial to adhere to the guidance given by the appropriate tax body.
+More Information: https://vatcheck.io/
